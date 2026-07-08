@@ -1,50 +1,41 @@
 # Insurance-Risk-and-Claim-Analysis-Dashboard
-Overview
-This project features an interactive Insurance Risk and Claim Analysis Dashboard. The dashboard was designed to help insurance stakeholders identify high-risk segments, understand claim distributions, and drive data-informed decisions regarding policy management and risk mitigation.
+Project Overview
+This project provides a comprehensive analytical view of insurance claims data. By visualizing key performance indicators (KPIs) and breakdown metrics, the dashboard helps insurance providers identify high-risk segments, optimize policy pricing strategies, and understand customer demographics to improve overall operational efficiency.
 
-📋 Problem Statement
-Insurance providers often face challenges in identifying which demographic groups or vehicle types contribute most significantly to overall claim costs. Without a centralized analysis, it is difficult to:
+Business Problem
+Insurance companies often struggle to manage risk effectively due to complex datasets involving varied customer demographics, vehicle types, and usage patterns. This project addresses:
 
-Identify high-risk customer segments.
+Risk Identification: Determining which demographics and vehicle categories contribute to the highest claim amounts.
 
-Understand the impact of vehicle usage (Commercial vs. Private) on financial liability.
+Operational Optimization: Identifying patterns in claim frequency to streamline the claim settlement process.
 
-Optimize premium pricing strategies based on trends in marital status, education, and geography.
+Strategic Decision Making: Understanding the relationship between customer education, marital status, and claim behavior to refine marketing and underwriting policies.
 
-🎯 Objective
-The primary objective of this dashboard is to provide a comprehensive visual overview of claim performance. Key goals include:
+Tools Used
+Visualization: Power BI (DAX, Power Query)
 
-Aggregating KPIs such as Total Policies, Total Claim Amount, and Average Claim Amount.
+Data Analysis: Microsoft Excel (Data Preparation & Modeling)
 
-Visualizing claim distribution across different dimensions like Car Make, Age, and Coverage Zone.
+Domain Focus: Risk Management, Financial Analytics, and Claims Processing
 
-Analyzing the interaction between socioeconomic factors (Education, Marital Status) and insurance claims.
+Key Insights
+Policy & Claims Volume: Analysis covers 37.542K total policies with a significant average claim amount of $5.00K.
 
-🛠️ Approach
-The dashboard was developed using a systematic business intelligence workflow:
+High-Risk Segments: Claims are predominantly driven by Private car usage ($150.4M) compared to commercial segments.
 
-Data Processing: Aggregated data related to policyholders, vehicle specifications, and historical claims.
+Make/Model Trends: Ford and Chevrolet represent the highest total claim amounts, indicating potential areas for targeted risk assessment.
 
-Exploratory Data Analysis (EDA): Identified key metrics, including claim frequency and financial liability trends.
+Customer Profile: High claim concentrations are observed among single policyholders with bachelor’s degrees, providing clear segments for risk-based pricing adjustments.
 
-Visualization Design: Utilized various components to make the data actionable:
+Geographic Distribution: Claims are evenly distributed across Urban, Suburban, and Rural zones, suggesting risk is not confined to specific environments.
 
-KPI Cards: For quick snapshots of total policies and claim totals.
+Analysis Process
+Data Cleaning & Preparation: Extracted raw claim data, handled missing values, and standardized formats in Power Query.
 
-Donut & Bar Charts: To compare Car Use, Coverage Zones, and Car Makes.
+Data Modeling: Created relationships between customer demographics, vehicle data, and coverage zones to enable robust filtering.
 
-Line Chart: To track claim amount trends across different Car Years.
+Calculation & DAX: Developed measures for Total Claim Amount, Average Claim Amount, and Claim Frequency using DAX to drive dynamic KPI cards.
 
-Matrix/Table: For cross-referencing Education and Marital Status.
+Dashboard Design: Implemented a dark-mode theme for professional visualization, utilizing slicers for Measure selection and charts to represent trends across age, car make, and education level.
 
-💡 Key Insights
-High-Impact Segments: There is a clear distinction in claim totals based on vehicle usage, with Private use accounting for significantly higher amounts than Commercial use.
-
-Demographic Vulnerability: Cross-tabulation shows distinct patterns in claims based on education and marital status, with single individuals appearing as a significant segment.
-
-Vehicle Trends: Ford and Chevrolet show the highest total claim amounts among all listed car makes.
-
-Geographic Risk: The distribution of claim amounts is relatively uniform across all coverage zones, including Urban and Rural areas.
-
-🏁 Conclusion
-The Insurance Risk and Claim Analysis dashboard successfully transforms raw policy data into a strategic tool. By identifying specific high-risk profiles—such as specific car makes and demographic segments—the organization can transition from reactive claim handling to proactive risk management and underwriting.
+Insight Generation: Evaluated visual patterns to identify business-critical trends impacting insurance profitability.
